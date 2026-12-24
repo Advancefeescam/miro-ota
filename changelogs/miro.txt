@@ -1,0 +1,5 @@
+Evolution X 17.0 Vanilla — POCO F7 Ultra (miro)
+===============================================
+
+Pre-release: Build 1 pending compilation and hardware verification.
+Required firmware baseline: HyperOS OS3.0.302.0 (OS3.0.302.0.WOMIDXM).
